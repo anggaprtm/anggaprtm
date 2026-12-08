@@ -1,15 +1,17 @@
-<p align="center">
-  <img src="assets/header.svg" alt="Aku Angga, a.k.a. felix-d-cat. Lulusan Data Science, full-stack developer, pencinta kucing." width="100%">
-</p>
+<a href="https://cataas.com/cat" title="Klik untuk kucing acak">
+  <img src="assets/header.svg" alt="Terminal felix-d-cat: potret kucing ASCII, nama ANGGA, a.k.a. felix-d-cat. Dari data science menjadi full-stack developer." width="100%">
+</a>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/background-Data_Science-C2417F?style=flat-square&logo=python&logoColor=white&labelColor=1d0f17" alt="Latar belakang Data Science">
-  <img src="https://img.shields.io/badge/now-Full--Stack_Developer-741847?style=flat-square&logo=laravel&logoColor=white&labelColor=1d0f17" alt="Sekarang Full-Stack Developer">
-  <img src="https://img.shields.io/badge/a.k.a.-felix--d--cat-E08AB8?style=flat-square&labelColor=1d0f17" alt="a.k.a. felix-d-cat">
-  <a href="https://github.com/anggaprtm?tab=followers"><img src="https://img.shields.io/github/followers/anggaprtm?style=flat-square&label=followers&color=741847&labelColor=1d0f17" alt="Followers"></a>
+  <img src="https://img.shields.io/badge/background-Data_Science-f472b6?style=flat-square&logo=python&logoColor=white&labelColor=0c0e14" alt="Latar belakang Data Science">
+  <img src="https://img.shields.io/badge/now-Full--Stack_Developer-a78bfa?style=flat-square&logo=laravel&logoColor=white&labelColor=0c0e14" alt="Sekarang Full-Stack Developer">
+  <img src="https://img.shields.io/badge/a.k.a.-felix--d--cat-67e8f9?style=flat-square&labelColor=0c0e14" alt="a.k.a. felix-d-cat">
+  <a href="https://github.com/anggaprtm?tab=followers"><img src="https://img.shields.io/github/followers/anggaprtm?style=flat-square&label=followers&color=f472b6&labelColor=0c0e14" alt="Followers"></a>
 </p>
 
-## 🐾 Hai, aku Angga
+<p align="center"><sub><code>tip:</code> klik kucing di atas untuk kucing acak 🐾</sub></p>
+
+## `❯ whoami`
 
 Aku memulai dari **data**: statistik, model, dan kebiasaan bertanya *"datanya bilang apa?"*. Lama-lama aku lebih senang membangun sesuatu yang langsung dipakai orang, jadi aku pindah jalur menjadi **full-stack developer**: dari database, back-end, tampilan, sampai mengurus servernya.
 
@@ -17,14 +19,24 @@ Kebanyakan yang kubuat sekarang adalah aplikasi untuk fakultas tempatku bekerja.
 
 Dan ya, aku suka kucing. Itu sebabnya di dunia kode aku kadang memakai nama **felix-d-cat**. 🐱
 
-## 🗺️ Perjalanan
+```yaml
+nama:      Angga
+alias:     felix-d-cat
+asal:      data science
+sekarang:  full-stack developer
+fokus:     aplikasi untuk publik yang lebih luas
+bahan_bakar: kopi FamilyMart
+kucing:    ya
+```
+
+## `❯ git log --journey`
 
 <p align="center">
   <img src="assets/journey.svg" alt="Dari Data Science, pindah jalur, menjadi Full-Stack, lalu aplikasi publik berikutnya" width="100%">
 </p>
 
 <details>
-<summary><b>01 · Data Science</b> — tempat semuanya bermula</summary>
+<summary><code>01</code> <b>Data Science</b> · tempat semuanya bermula</summary>
 
 <br>
 
@@ -33,7 +45,7 @@ Dari sini aku belajar berpikir dengan data: merapikannya, mencari polanya, dan t
 </details>
 
 <details>
-<summary><b>02 · Pindah jalur</b> — dari notebook ke web app</summary>
+<summary><code>02</code> <b>Pindah jalur</b> · dari notebook ke web app</summary>
 
 <br>
 
@@ -42,7 +54,7 @@ Analisis yang berhenti di notebook jarang dipakai siapa-siapa. Aku ingin hasilny
 </details>
 
 <details>
-<summary><b>03 · Full-Stack</b> — sekarang</summary>
+<summary><code>03</code> <b>Full-Stack</b> · sekarang</summary>
 
 <br>
 
@@ -51,7 +63,7 @@ Aku mengerjakan semuanya sendiri: rancangan database, back-end, antarmuka, bot, 
 </details>
 
 <details>
-<summary><b>04 · Aplikasi publik</b> — berikutnya</summary>
+<summary><code>04</code> <b>Aplikasi publik</b> · berikutnya</summary>
 
 <br>
 
@@ -59,64 +71,81 @@ Belum ada yang diumumkan. Tapi arahnya jelas: aplikasi yang dipakai orang banyak
 
 </details>
 
-## 🧰 Peralatan
+## `❯ ls ~/tools`
 
 <p align="center">
-  <img src="assets/skills.svg" alt="Data: Python, SQL, Statistik, Machine Learning. Web: PHP, Laravel, JavaScript, TypeScript, React, Next.js, MySQL, Prisma. Server: Linux, Nginx, Apache, Proxmox, Supervisor, Git." width="100%">
+  <img src="assets/skills.svg" alt="Data: Python, SQL, Statistik, Machine Learning, Visualisasi data. Web: PHP, Laravel, JavaScript, TypeScript, React, Next.js, MySQL, Prisma, Tailwind, Bootstrap. Server: Linux, Nginx, Apache, Proxmox, Supervisor, Git." width="100%">
 </p>
 
-## 🛠️ Karya
+## `❯ ls ~/projects`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>🏛️ FTMM-Nexus</b> <sub>(privat)</sub><br>
+      <b>🏛️ FTMM-Nexus</b> <sub><code>private</code></sub><br>
       Sistem manajemen terpadu untuk fakultas: booking ruang, persuratan, ormawa, presensi, denah gedung, arsip digital, sampai asisten AI.<br>
-      <sub>Laravel · MySQL · Alpine · React</sub>
+      <sub><code>Laravel</code> <code>MySQL</code> <code>Alpine</code> <code>React</code></sub>
     </td>
     <td width="50%" valign="top">
       <b>🎯 <a href="https://github.com/anggaprtm/obe-ftmm">OBE FTMM</a></b><br>
       Menghitung ketercapaian CPL untuk kurikulum <i>outcome-based</i>: skor asesmen dihitung naik ke Sub-CPMK, CPMK, lalu CPL.<br>
-      <sub>Laravel</sub>
+      <sub><code>Laravel</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <b>📲 <a href="https://github.com/anggaprtm/presensi-event">Presensi Event</a></b><br>
       Presensi kegiatan lewat scan QR: peserta dapat e-ticket, kehadiran tercatat per sesi.<br>
-      <sub>Next.js 16 · React 19 · Prisma</sub>
+      <sub><code>Next.js 16</code> <code>React 19</code> <code>Prisma</code></sub>
     </td>
     <td width="50%" valign="top">
       <b>🔎 <a href="https://github.com/anggaprtm/lost-n-found">Lost &amp; Found FTMM</a></b><br>
       Portal barang hilang dan temuan, tempat orang saling mengembalikan barang.<br>
-      <sub>Laravel</sub>
+      <sub><code>Laravel</code></sub>
     </td>
   </tr>
 </table>
 
-<p align="center"><sub>🐾 Slot berikutnya masih kosong, sedang dipikirkan.</sub></p>
+<p align="center"><sub><code>[ slot berikutnya: kosong · sedang dipikirkan ]</code></sub></p>
 
-## 📈 Jejak kontribusi
+## `❯ metrics --live`
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/741847/anggaprtm" alt="Grafik kontribusi GitHub anggaprtm" width="100%">
+  <img src="metrics.terminal.svg" alt="Kalender kontribusi isometrik dan bahasa yang paling sering kupakai" width="100%">
 </p>
 
-## 🐱 Pojok kucing
+<details>
+<summary><code>❯ metrics --habits</code> · kebiasaan ngoding & pencapaian</summary>
+
+<br>
+
+<p align="center">
+  <img src="metrics.habits.svg" alt="Kebiasaan ngoding dan pencapaian GitHub" width="100%">
+</p>
+
+</details>
+
+<sub>Diperbarui otomatis tiap hari oleh <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
+
+## `❯ cat ~/.purrc`
 
 <details>
-<summary>Elus kucingnya</summary>
+<summary><code>❯ pet --cat</code></summary>
 
-```text
+```console
+$ pet --cat
    /\_/\
   ( -.- )   purrrrrr...
   /  >  \   (kucingnya senang. lanjut ngoding.)
+
+[ok] mood kucing: +12
+[ok] produktivitas: +3
 ```
 
 </details>
 
 <details>
-<summary>Beberapa hal tentangku</summary>
+<summary><code>❯ cat fakta.txt</code></summary>
 
 <br>
 
@@ -125,6 +154,18 @@ Belum ada yang diumumkan. Tapi arahnya jelas: aplikasi yang dipakai orang banyak
 - ☕ Ditenagai kopi FamilyMart.
 - 🏷️ Rilis diberi tag kalender, misalnya `v2026.12.1`, karena lebih gampang diingat daripada menebak minor atau major.
 - 🎲 Mau [kucing acak](https://cataas.com/cat)? Klik saja.
+
+</details>
+
+<details>
+<summary><code>❯ sudo feed --cat</code></summary>
+
+```console
+$ sudo feed --cat
+[sudo] password for felix-d-cat: ********
+Sorry, user felix-d-cat is not allowed to execute 'feed' as root.
+Kucingnya sudah makan 3 kali hari ini. Coba lagi nanti. =^.^=
+```
 
 </details>
 

@@ -1,42 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 258" width="1000" height="258" role="img" aria-label="Peralatan: Data (Python, SQL, Statistik, Machine Learning, Visualisasi data); Web (PHP, Laravel, JavaScript, TypeScript, React, Next.js, MySQL, Prisma, Tailwind, Bootstrap); Server (Linux, Nginx, Apache, Proxmox, Supervisor, Git)">
   <style>
-    .sans { font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .sans { font-family: "Inter", "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif; }
     .chip { animation: muncul .6s ease both; }
     @keyframes muncul { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) { .chip { animation: none; } }
   </style>
-  <rect width="1000" height="258" rx="18" fill="#1b0c1f"/>
+  <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1f2430" stroke-width=".6" opacity=".55"/></pattern></defs>
+  <rect width="1000" height="258" rx="18" fill="#0c0e14"/>
+  <rect width="1000" height="258" rx="18" fill="url(#grid)"/>
+  <rect x=".5" y=".5" width="999" height="257" rx="17.5" fill="none" stroke="#1f2430"/>
   <g>
-  <text class="sans" x="34" y="42" font-size="19" font-weight="800" fill="#f6edf1">Data</text>
-  <text class="sans" x="34" y="61" font-size="12" fill="#e08ab8">asalku</text>
-    <g class="chip"><rect x="190" y="28" width="84" height="30" rx="15" fill="#e08ab8" fill-opacity=".14" stroke="#e08ab8" stroke-opacity=".7"/><circle cx="204" cy="43" r="3" fill="#e08ab8"/><text class="sans" x="214" y="48" font-size="13" fill="#f6edf1">Python</text></g>
-    <g class="chip"><rect x="284" y="28" width="61" height="30" rx="15" fill="#e08ab8" fill-opacity=".14" stroke="#e08ab8" stroke-opacity=".7"/><circle cx="298" cy="43" r="3" fill="#e08ab8"/><text class="sans" x="308" y="48" font-size="13" fill="#f6edf1">SQL</text></g>
-    <g class="chip"><rect x="355" y="28" width="107" height="30" rx="15" fill="#e08ab8" fill-opacity=".14" stroke="#e08ab8" stroke-opacity=".7"/><circle cx="369" cy="43" r="3" fill="#e08ab8"/><text class="sans" x="379" y="48" font-size="13" fill="#f6edf1">Statistik</text></g>
-    <g class="chip"><rect x="472" y="28" width="161" height="30" rx="15" fill="#e08ab8" fill-opacity=".14" stroke="#e08ab8" stroke-opacity=".7"/><circle cx="486" cy="43" r="3" fill="#e08ab8"/><text class="sans" x="496" y="48" font-size="13" fill="#f6edf1">Machine Learning</text></g>
-    <g class="chip"><rect x="643" y="28" width="161" height="30" rx="15" fill="#e08ab8" fill-opacity=".14" stroke="#e08ab8" stroke-opacity=".7"/><circle cx="657" cy="43" r="3" fill="#e08ab8"/><text class="sans" x="667" y="48" font-size="13" fill="#f6edf1">Visualisasi data</text></g>
+  <text class="sans" x="34" y="42" font-size="19" font-weight="800" fill="#e6e8ef">Data</text>
+  <text class="sans" x="34" y="61" font-size="12" fill="#f472b6" font-family="JetBrains Mono,Fira Code,ui-monospace,Menlo,Consolas,monospace">// asalku</text>
+    <g class="chip"><rect x="190" y="28" width="84" height="30" rx="15" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".7"/><circle cx="204" cy="43" r="3" fill="#f472b6"/><text class="sans" x="214" y="48" font-size="13" fill="#e6e8ef">Python</text></g>
+    <g class="chip"><rect x="284" y="28" width="61" height="30" rx="15" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".7"/><circle cx="298" cy="43" r="3" fill="#f472b6"/><text class="sans" x="308" y="48" font-size="13" fill="#e6e8ef">SQL</text></g>
+    <g class="chip"><rect x="355" y="28" width="107" height="30" rx="15" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".7"/><circle cx="369" cy="43" r="3" fill="#f472b6"/><text class="sans" x="379" y="48" font-size="13" fill="#e6e8ef">Statistik</text></g>
+    <g class="chip"><rect x="472" y="28" width="161" height="30" rx="15" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".7"/><circle cx="486" cy="43" r="3" fill="#f472b6"/><text class="sans" x="496" y="48" font-size="13" fill="#e6e8ef">Machine Learning</text></g>
+    <g class="chip"><rect x="643" y="28" width="161" height="30" rx="15" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".7"/><circle cx="657" cy="43" r="3" fill="#f472b6"/><text class="sans" x="667" y="48" font-size="13" fill="#e6e8ef">Visualisasi data</text></g>
 </g>
 <g>
-  <text class="sans" x="34" y="108" font-size="19" font-weight="800" fill="#f6edf1">Web</text>
-  <text class="sans" x="34" y="127" font-size="12" fill="#ffb36b">rumahku sekarang</text>
-    <g class="chip"><rect x="190" y="94" width="61" height="30" rx="15" fill="#ffb36b" fill-opacity=".14" stroke="#ffb36b" stroke-opacity=".7"/><circle cx="204" cy="109" r="3" fill="#ffb36b"/><text class="sans" x="214" y="114" font-size="13" fill="#f6edf1">PHP</text></g>
-    <g class="chip"><rect x="261" y="94" width="91" height="30" rx="15" fill="#ffb36b" fill-opacity=".14" stroke="#ffb36b" stroke-opacity=".7"/><circle cx="275" cy="109" r="3" fill="#ffb36b"/><text class="sans" x="285" y="114" font-size="13" fill="#f6edf1">Laravel</text></g>
-    <g class="chip"><rect x="362" y="94" width="115" height="30" rx="15" fill="#ffb36b" fill-opacity=".14" stroke="#ffb36b" stroke-opacity=".7"/><circle cx="376" cy="109" r="3" fill="#ffb36b"/><text class="sans" x="386" y="114" font-size="13" fill="#f6edf1">JavaScript</text></g>
-    <g class="chip"><rect x="487" y="94" width="115" height="30" rx="15" fill="#ffb36b" fill-opacity=".14" stroke="#ffb36b" stroke-opacity=".7"/><circle cx="501" cy="109" r="3" fill="#ffb36b"/><text class="sans" x="511" y="114" font-size="13" fill="#f6edf1">TypeScript</text></g>
-    <g class="chip"><rect x="612" y="94" width="76" height="30" rx="15" fill="#ffb36b" fill-opacity=".14" stroke="#ffb36b" stroke-opacity=".7"/><circle cx="626" cy="109" r="3" fill="#ffb36b"/><text class="sans" x="636" y="114" font-size="13" fill="#f6edf1">React</text></g>
-    <g class="chip"><rect x="698" y="94" width="91" height="30" rx="15" fill="#ffb36b" fill-opacity=".14" stroke="#ffb36b" stroke-opacity=".7"/><circle cx="712" cy="109" r="3" fill="#ffb36b"/><text class="sans" x="722" y="114" font-size="13" fill="#f6edf1">Next.js</text></g>
-    <g class="chip"><rect x="799" y="94" width="76" height="30" rx="15" fill="#ffb36b" fill-opacity=".14" stroke="#ffb36b" stroke-opacity=".7"/><circle cx="813" cy="109" r="3" fill="#ffb36b"/><text class="sans" x="823" y="114" font-size="13" fill="#f6edf1">MySQL</text></g>
-    <g class="chip"><rect x="190" y="134" width="84" height="30" rx="15" fill="#ffb36b" fill-opacity=".14" stroke="#ffb36b" stroke-opacity=".7"/><circle cx="204" cy="149" r="3" fill="#ffb36b"/><text class="sans" x="214" y="154" font-size="13" fill="#f6edf1">Prisma</text></g>
-    <g class="chip"><rect x="284" y="134" width="99" height="30" rx="15" fill="#ffb36b" fill-opacity=".14" stroke="#ffb36b" stroke-opacity=".7"/><circle cx="298" cy="149" r="3" fill="#ffb36b"/><text class="sans" x="308" y="154" font-size="13" fill="#f6edf1">Tailwind</text></g>
-    <g class="chip"><rect x="393" y="134" width="107" height="30" rx="15" fill="#ffb36b" fill-opacity=".14" stroke="#ffb36b" stroke-opacity=".7"/><circle cx="407" cy="149" r="3" fill="#ffb36b"/><text class="sans" x="417" y="154" font-size="13" fill="#f6edf1">Bootstrap</text></g>
+  <text class="sans" x="34" y="108" font-size="19" font-weight="800" fill="#e6e8ef">Web</text>
+  <text class="sans" x="34" y="127" font-size="12" fill="#a78bfa" font-family="JetBrains Mono,Fira Code,ui-monospace,Menlo,Consolas,monospace">// rumahku sekarang</text>
+    <g class="chip"><rect x="190" y="94" width="61" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="204" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="214" y="114" font-size="13" fill="#e6e8ef">PHP</text></g>
+    <g class="chip"><rect x="261" y="94" width="91" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="275" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="285" y="114" font-size="13" fill="#e6e8ef">Laravel</text></g>
+    <g class="chip"><rect x="362" y="94" width="115" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="376" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="386" y="114" font-size="13" fill="#e6e8ef">JavaScript</text></g>
+    <g class="chip"><rect x="487" y="94" width="115" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="501" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="511" y="114" font-size="13" fill="#e6e8ef">TypeScript</text></g>
+    <g class="chip"><rect x="612" y="94" width="76" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="626" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="636" y="114" font-size="13" fill="#e6e8ef">React</text></g>
+    <g class="chip"><rect x="698" y="94" width="91" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="712" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="722" y="114" font-size="13" fill="#e6e8ef">Next.js</text></g>
+    <g class="chip"><rect x="799" y="94" width="76" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="813" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="823" y="114" font-size="13" fill="#e6e8ef">MySQL</text></g>
+    <g class="chip"><rect x="190" y="134" width="84" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="204" cy="149" r="3" fill="#a78bfa"/><text class="sans" x="214" y="154" font-size="13" fill="#e6e8ef">Prisma</text></g>
+    <g class="chip"><rect x="284" y="134" width="99" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="298" cy="149" r="3" fill="#a78bfa"/><text class="sans" x="308" y="154" font-size="13" fill="#e6e8ef">Tailwind</text></g>
+    <g class="chip"><rect x="393" y="134" width="107" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="407" cy="149" r="3" fill="#a78bfa"/><text class="sans" x="417" y="154" font-size="13" fill="#e6e8ef">Bootstrap</text></g>
 </g>
 <g>
-  <text class="sans" x="34" y="200" font-size="19" font-weight="800" fill="#f6edf1">Server</text>
-  <text class="sans" x="34" y="219" font-size="12" fill="#8be9a8">biar tetap hidup</text>
-    <g class="chip"><rect x="190" y="186" width="76" height="30" rx="15" fill="#8be9a8" fill-opacity=".14" stroke="#8be9a8" stroke-opacity=".7"/><circle cx="204" cy="201" r="3" fill="#8be9a8"/><text class="sans" x="214" y="206" font-size="13" fill="#f6edf1">Linux</text></g>
-    <g class="chip"><rect x="276" y="186" width="76" height="30" rx="15" fill="#8be9a8" fill-opacity=".14" stroke="#8be9a8" stroke-opacity=".7"/><circle cx="290" cy="201" r="3" fill="#8be9a8"/><text class="sans" x="300" y="206" font-size="13" fill="#f6edf1">Nginx</text></g>
-    <g class="chip"><rect x="362" y="186" width="84" height="30" rx="15" fill="#8be9a8" fill-opacity=".14" stroke="#8be9a8" stroke-opacity=".7"/><circle cx="376" cy="201" r="3" fill="#8be9a8"/><text class="sans" x="386" y="206" font-size="13" fill="#f6edf1">Apache</text></g>
-    <g class="chip"><rect x="456" y="186" width="91" height="30" rx="15" fill="#8be9a8" fill-opacity=".14" stroke="#8be9a8" stroke-opacity=".7"/><circle cx="470" cy="201" r="3" fill="#8be9a8"/><text class="sans" x="480" y="206" font-size="13" fill="#f6edf1">Proxmox</text></g>
-    <g class="chip"><rect x="557" y="186" width="115" height="30" rx="15" fill="#8be9a8" fill-opacity=".14" stroke="#8be9a8" stroke-opacity=".7"/><circle cx="571" cy="201" r="3" fill="#8be9a8"/><text class="sans" x="581" y="206" font-size="13" fill="#f6edf1">Supervisor</text></g>
-    <g class="chip"><rect x="682" y="186" width="61" height="30" rx="15" fill="#8be9a8" fill-opacity=".14" stroke="#8be9a8" stroke-opacity=".7"/><circle cx="696" cy="201" r="3" fill="#8be9a8"/><text class="sans" x="706" y="206" font-size="13" fill="#f6edf1">Git</text></g>
+  <text class="sans" x="34" y="200" font-size="19" font-weight="800" fill="#e6e8ef">Server</text>
+  <text class="sans" x="34" y="219" font-size="12" fill="#67e8f9" font-family="JetBrains Mono,Fira Code,ui-monospace,Menlo,Consolas,monospace">// biar tetap hidup</text>
+    <g class="chip"><rect x="190" y="186" width="76" height="30" rx="15" fill="#67e8f9" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".7"/><circle cx="204" cy="201" r="3" fill="#67e8f9"/><text class="sans" x="214" y="206" font-size="13" fill="#e6e8ef">Linux</text></g>
+    <g class="chip"><rect x="276" y="186" width="76" height="30" rx="15" fill="#67e8f9" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".7"/><circle cx="290" cy="201" r="3" fill="#67e8f9"/><text class="sans" x="300" y="206" font-size="13" fill="#e6e8ef">Nginx</text></g>
+    <g class="chip"><rect x="362" y="186" width="84" height="30" rx="15" fill="#67e8f9" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".7"/><circle cx="376" cy="201" r="3" fill="#67e8f9"/><text class="sans" x="386" y="206" font-size="13" fill="#e6e8ef">Apache</text></g>
+    <g class="chip"><rect x="456" y="186" width="91" height="30" rx="15" fill="#67e8f9" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".7"/><circle cx="470" cy="201" r="3" fill="#67e8f9"/><text class="sans" x="480" y="206" font-size="13" fill="#e6e8ef">Proxmox</text></g>
+    <g class="chip"><rect x="557" y="186" width="115" height="30" rx="15" fill="#67e8f9" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".7"/><circle cx="571" cy="201" r="3" fill="#67e8f9"/><text class="sans" x="581" y="206" font-size="13" fill="#e6e8ef">Supervisor</text></g>
+    <g class="chip"><rect x="682" y="186" width="61" height="30" rx="15" fill="#67e8f9" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".7"/><circle cx="696" cy="201" r="3" fill="#67e8f9"/><text class="sans" x="706" y="206" font-size="13" fill="#e6e8ef">Git</text></g>
 </g>
 </svg>
