@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Kucing tidur. Terima kasih sudah mampir.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="A sleeping cat. Thanks for stopping by.">
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1f2430" stroke-width=".6" opacity=".55"/></pattern><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0e14"/><stop offset="1" stop-color="#141a2a"/></linearGradient></defs>
   <style>
@@ -28,7 +28,7 @@
       <text class="z" x="-20" y="-22" font-size="22">z</text><text class="z z2" x="-20" y="-22" font-size="17">z</text><text class="z z3" x="-20" y="-22" font-size="13">z</text>
     </g>
   </g>
-  <text class="sans" x="290" y="70" font-size="26" font-weight="800" fill="#e6e8ef">Terima kasih sudah mampir.</text>
-  <text class="sans" x="290" y="100" font-size="16" fill="#9aa1b2">Kalau kamu sampai di sini, kita sama-sama suka kucing, atau penasaran.</text>
-  <text class="sans" x="290" y="124" font-size="14" fill="#f472b6">Dibuat dengan cinta dan kopi FamilyMart.</text>
+  <text class="sans" x="290" y="70" font-size="26" font-weight="800" fill="#e6e8ef">Thanks for stopping by.</text>
+  <text class="sans" x="290" y="100" font-size="16" fill="#9aa1b2">If you made it this far, we either both love cats, or you are just curious.</text>
+  <text class="sans" x="290" y="124" font-size="14" fill="#f472b6">Made with love and coffee.</text>
 </svg>

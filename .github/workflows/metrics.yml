@@ -1,11 +1,11 @@
-# Membuat metrics.terminal.svg dan metrics.habits.svg lewat lowlighter/metrics.
-# Butuh secret METRICS_TOKEN: personal access token (classic).
-# Tanpa scope sudah cukup untuk data publik; tambah scope "repo" kalau
-# repositori privat (mis. FTMM-Nexus) ikut dihitung di bahasa dan kebiasaan.
+# Builds metrics.terminal.svg and metrics.habits.svg with lowlighter/metrics.
+# Needs the METRICS_TOKEN secret: a classic personal access token.
+# No scopes are needed for public data; add the "repo" scope to include
+# private repositories (e.g. FTMM-Nexus) in languages and habits.
 name: Metrics
 
 on:
-  schedule: [{ cron: "0 17 * * *" }]   # 00:00 WIB
+  schedule: [{ cron: "0 17 * * *" }]   # 00:00 WIB (UTC+7)
   workflow_dispatch:
   push:
     branches: [main]
@@ -17,7 +17,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Kalender isometrik & bahasa (template terminal)
+      - name: Isometric calendar & languages (terminal template)
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -32,7 +32,7 @@ jobs:
           plugin_languages_limit: 6
           plugin_languages_ignored: html, css, blade, scss
 
-      - name: Kebiasaan & pencapaian (template classic)
+      - name: Habits & achievements (classic template)
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}

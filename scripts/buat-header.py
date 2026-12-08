@@ -178,8 +178,8 @@ def wordmark(x0, y0, cw, ch):
 # (perintah, keluaran sebagai daftar (teks, warna))
 PERINTAH = [
     ("whoami", [("angga", TEKS), ("  ·  a.k.a. ", REDUP), ("felix-d-cat", PINK)]),
-    ("cat ~/jalur.txt", [("data science ", UNGU), ("──▶ ", REDUP), ("full-stack developer", CYAN)]),
-    ("purr --status", [("● ", HIJAU), ("online", TEKS), ("   kopi: ", REDUP), ("cukup", KUNING), ("   kucing: ", REDUP), ("dielus", PINK)]),
+    ("cat ~/path.txt", [("data science ", UNGU), ("──▶ ", REDUP), ("full-stack developer", CYAN)]),
+    ("purr --status", [("● ", HIJAU), ("online", TEKS), ("   coffee: ", REDUP), ("enough", KUNING), ("   cat: ", REDUP), ("petted", PINK)]),
 ]
 
 CW = 9.0          # lebar satu karakter mono 15px, dipaksa lewat textLength
@@ -291,7 +291,7 @@ def susun():
     }}""")
 
     lebar_jendela = W - 24
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Terminal felix-d-cat: potret kucing ASCII, nama ANGGA, a.k.a. felix-d-cat, dari data science menjadi full-stack developer.">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="felix-d-cat terminal: ASCII cat portrait, the name ANGGA, a.k.a. felix-d-cat, from data science to full-stack developer.">
   <defs>
     <linearGradient id="aurora" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{W}" y2="0" spreadMethod="reflect">
       <stop offset="0" stop-color="{CYAN}"/><stop offset=".3" stop-color="{UNGU}"/><stop offset=".55" stop-color="{PINK}"/><stop offset=".8" stop-color="{UNGU}"/><stop offset="1" stop-color="{CYAN}"/>
@@ -364,8 +364,8 @@ def susun():
     <path d="M12 {H - 44.5}H{W - 12}" stroke="{GARIS}"/>
     <rect x="12" y="{H - 44}" width="96" height="32" fill="{PINK}"/>
     {teks_mono(26, H - 23, "=^.^= 0", BG, ukuran=12, lebar=7.2, extra=' font-weight="700"')}
-    {teks_mono(124, H - 23, "profil", TEKS, ukuran=12, lebar=7.2)}
-    {teks_mono(184, H - 23, "⎇ main", UNGU, ukuran=12, lebar=7.2)}
+    {teks_mono(124, H - 23, "profile", TEKS, ukuran=12, lebar=7.2)}
+    {teks_mono(192, H - 23, "⎇ main", UNGU, ukuran=12, lebar=7.2)}
     {teks_mono(W - 300, H - 23, "Asia/Jakarta", REDUP, ukuran=12, lebar=7.2)}
     {teks_mono(W - 196, H - 23, "purr", PINK, ukuran=12, lebar=7.2)}
     <rect x="{W - 158}" y="{H - 33}" width="80" height="10" rx="5" fill="{GARIS}"/>

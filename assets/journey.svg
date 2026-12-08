@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-label="Perjalanan: dari Data Science, pindah jalur, menjadi Full-Stack Developer, lalu aplikasi untuk publik.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-label="Journey: from Data Science, a career switch, to Full-Stack Developer, then apps for the public.">
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1f2430" stroke-width=".6" opacity=".55"/></pattern>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0e14"/><stop offset="1" stop-color="#121522"/></linearGradient>
@@ -38,19 +38,19 @@
   <!-- label (bergantian atas/bawah) -->
   <text class="nomor mono" x="110" y="190">01</text>
   <text class="judul sans" x="110" y="210">Data Science</text>
-  <text class="ket sans" x="110" y="229">angka, model, rasa penasaran</text>
+  <text class="ket sans" x="110" y="229">numbers, models, curiosity</text>
 
   <text class="nomor mono" x="370" y="22">02</text>
-  <text class="judul sans" x="370" y="42">Pindah jalur</text>
-  <text class="ket sans" x="370" y="60">dari notebook ke web app</text>
+  <text class="judul sans" x="370" y="42">The switch</text>
+  <text class="ket sans" x="370" y="60">from notebooks to web apps</text>
 
   <text class="nomor mono" x="630" y="190">03</text>
   <text class="judul sans" x="630" y="210">Full-Stack</text>
-  <text class="ket sans" x="630" y="229">dari database sampai server</text>
+  <text class="ket sans" x="630" y="229">from database to server</text>
 
   <text class="nomor mono" x="890" y="22">04</text>
-  <text class="judul sans" x="890" y="42">Aplikasi publik</text>
-  <text class="ket sans" x="890" y="60">berikutnya, segera</text>
+  <text class="judul sans" x="890" y="42">Public apps</text>
+  <text class="ket sans" x="890" y="60">next, coming soon</text>
 
   <!-- kucing kecil menyusuri jalur -->
   <g>

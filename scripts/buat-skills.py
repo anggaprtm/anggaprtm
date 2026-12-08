@@ -9,9 +9,9 @@ from pathlib import Path
 
 # (judul, keterangan, warna aksen, isi)
 KELOMPOK = [
-    ("Data", "asalku", "#f472b6", ["Python", "SQL", "Statistik", "Machine Learning", "Visualisasi data"]),
-    ("Web", "rumahku sekarang", "#a78bfa", ["PHP", "Laravel", "JavaScript", "TypeScript", "React", "Next.js", "MySQL", "Prisma", "Tailwind", "Bootstrap"]),
-    ("Server", "biar tetap hidup", "#67e8f9", ["Linux", "Nginx", "Apache", "Proxmox", "Supervisor", "Git"]),
+    ("Data", "where I started", "#f472b6", ["Python", "SQL", "Statistics", "Machine Learning", "Data Visualization"]),
+    ("Web", "home these days", "#a78bfa", ["PHP", "Laravel", "JavaScript", "TypeScript", "React", "Next.js", "MySQL", "Prisma", "Tailwind", "Bootstrap"]),
+    ("Server", "keeping it alive", "#67e8f9", ["Linux", "Nginx", "Apache", "Proxmox", "Supervisor", "Git"]),
 ]
 
 LEBAR, KIRI, KANAN, TINGGI_CHIP, JARAK = 1000, 190, 36, 30, 10
@@ -37,7 +37,7 @@ for judul, ket, warna, isi in KELOMPOK:
     y = y_awal + max(tinggi, 44) + 22
 
 total = y + 6
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {LEBAR} {total}" width="{LEBAR}" height="{total}" role="img" aria-label="Peralatan: {escape("; ".join(k[0] + " (" + ", ".join(k[3]) + ")" for k in KELOMPOK))}">
+svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {LEBAR} {total}" width="{LEBAR}" height="{total}" role="img" aria-label="Tools: {escape("; ".join(k[0] + " (" + ", ".join(k[3]) + ")" for k in KELOMPOK))}">
   <style>
     .sans {{ font-family: "Inter", "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif; }}
     .chip {{ animation: muncul .6s ease both; }}
