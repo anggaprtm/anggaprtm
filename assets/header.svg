@@ -1,59 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-label="Angga I. Pratama, a.k.a. felix-d-cat">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Hai, aku Angga, a.k.a. felix-d-cat. Lulusan Data Science, full-stack developer, pencinta kucing.">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#16080f"/><stop offset=".62" stop-color="#2a0f1f"/><stop offset="1" stop-color="#741847"/>
+    <linearGradient id="langit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f0714"/><stop offset=".6" stop-color="#26102a"/><stop offset="1" stop-color="#5a1646"/>
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".05"/>
-    </pattern>
-    <radialGradient id="glow" cx=".88" cy=".08" r=".62">
-      <stop offset="0" stop-color="#e08ab8" stop-opacity=".38"/><stop offset="1" stop-color="#e08ab8" stop-opacity="0"/>
-    </radialGradient>
+    <clipPath id="potong"><rect width="1000" height="300" rx="18"/></clipPath>
   </defs>
   <style>
-    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .sans { font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif; }
-    .mata { transform-box: fill-box; transform-origin: center; animation: kedip 5s infinite; }
-    .kursor { fill: #e08ab8; animation: kursor 1.1s steps(1) infinite; }
-    .bintang { animation: kelip 3.2s ease-in-out infinite; }
-    .bintang:nth-of-type(2n) { animation-delay: -1.1s; } .bintang:nth-of-type(3n) { animation-delay: -2.2s; }
-    .kucing { animation: naik 6s ease-in-out infinite; }
-    @keyframes kedip { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.08); } }
-    @keyframes kursor { 50% { fill: transparent; } }
-    @keyframes kelip { 0%, 100% { opacity: .15; } 50% { opacity: .9; } }
-    @keyframes naik { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
-    @media (prefers-reduced-motion: reduce) { .mata, .kursor, .bintang, .kucing { animation: none; } }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .terbang { animation: terbang 15s linear infinite; }
+    .naik { animation: naik 1.1s ease-in-out infinite; }
+    .pelangi rect { animation: gelombang 1.1s ease-in-out infinite; }
+    .pelangi rect:nth-child(2) { animation-delay: -.12s; } .pelangi rect:nth-child(3) { animation-delay: -.24s; }
+    .pelangi rect:nth-child(4) { animation-delay: -.36s; } .pelangi rect:nth-child(5) { animation-delay: -.48s; }
+    .pelangi rect:nth-child(6) { animation-delay: -.6s; }
+    .kaki { transform-box: fill-box; transform-origin: top center; animation: lari .5s ease-in-out infinite; }
+    .kaki.b { animation-delay: -.25s; }
+    .ekor { transform-box: fill-box; transform-origin: left center; animation: kibas 1.1s ease-in-out infinite; }
+    .mata { transform-box: fill-box; transform-origin: center; animation: kedip 4.8s infinite; }
+    .bintang { animation: kelip 3s ease-in-out infinite; }
+    .bintang:nth-child(2n) { animation-delay: -1s; } .bintang:nth-child(3n) { animation-delay: -2s; }
+    .geser { animation: geser 30s linear infinite; }
+    @keyframes terbang { from { transform: translateX(-120px); } to { transform: translateX(1180px); } }
+    @keyframes naik { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+    @keyframes gelombang { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+    @keyframes lari { 0%, 100% { transform: rotate(14deg); } 50% { transform: rotate(-14deg); } }
+    @keyframes kibas { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(14deg); } }
+    @keyframes kedip { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+    @keyframes kelip { 0%, 100% { opacity: .18; } 50% { opacity: 1; } }
+    @keyframes geser { from { transform: translateX(0); } to { transform: translateX(-1000px); } }
+    @media (prefers-reduced-motion: reduce) { .terbang, .naik, .pelangi rect, .kaki, .ekor, .mata, .bintang, .geser { animation: none; } .terbang { transform: translateX(700px); } }
   </style>
 
-  <rect width="1000" height="280" rx="18" fill="url(#bg)"/>
-  <rect width="1000" height="280" rx="18" fill="url(#grid)"/>
-  <rect width="1000" height="280" rx="18" fill="url(#glow)"/>
-
-  <g fill="#f6edf1">
-    <circle class="bintang" cx="880" cy="52" r="2"/><circle class="bintang" cx="930" cy="96" r="1.5"/>
-    <circle class="bintang" cx="812" cy="38" r="1.5"/><circle class="bintang" cx="952" cy="40" r="2"/>
-    <circle class="bintang" cx="905" cy="150" r="1.5"/><circle class="bintang" cx="780" cy="86" r="1.2"/>
-  </g>
-
-  <!-- kucing: posisi lewat <g transform>, gerak lewat CSS pada anaknya (CSS transform menimpa atribut transform) -->
-  <g transform="translate(130 150)"><g class="kucing">
-    <path d="M-58 -20 L-52 -78 L-14 -50 Z" fill="#1d0f17" stroke="#e08ab8" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M58 -20 L52 -78 L14 -50 Z" fill="#1d0f17" stroke="#e08ab8" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M-46 -34 L-44 -62 L-26 -48 Z" fill="#e08ab8" opacity=".55"/>
-    <path d="M46 -34 L44 -62 L26 -48 Z" fill="#e08ab8" opacity=".55"/>
-    <ellipse cx="0" cy="8" rx="66" ry="58" fill="#1d0f17" stroke="#e08ab8" stroke-width="4"/>
-    <ellipse class="mata" cx="-24" cy="0" rx="8" ry="11" fill="#f6edf1"/>
-    <ellipse class="mata" cx="24" cy="0" rx="8" ry="11" fill="#f6edf1"/>
-    <circle cx="-22" cy="-2" r="3.2" fill="#741847"/><circle cx="26" cy="-2" r="3.2" fill="#741847"/>
-    <path d="M-6 22 L6 22 L0 29 Z" fill="#e08ab8"/>
-    <path d="M0 29 Q-8 40 -17 36 M0 29 Q8 40 17 36" fill="none" stroke="#e08ab8" stroke-width="3" stroke-linecap="round"/>
-    <g stroke="#e08ab8" stroke-width="2.5" stroke-linecap="round" opacity=".8">
-      <path d="M-40 20 L-82 12"/><path d="M-40 28 L-84 34"/><path d="M40 20 L82 12"/><path d="M40 28 L84 34"/>
+  <g clip-path="url(#potong)">
+    <rect width="1000" height="300" fill="url(#langit)"/>
+    <!-- bintang bergeser pelan, diulang dua kali supaya mulus -->
+    <g class="geser" fill="#f6edf1">
+      <g class="bintang"><circle cx="90" cy="46" r="1.6"/><circle cx="260" cy="30" r="1.2"/><circle cx="420" cy="70" r="1.8"/><circle cx="610" cy="40" r="1.3"/><circle cx="780" cy="64" r="1.7"/><circle cx="930" cy="28" r="1.2"/></g>
+      <g class="bintang"><circle cx="150" cy="104" r="1.2"/><circle cx="330" cy="120" r="1.6"/><circle cx="520" cy="98" r="1.1"/><circle cx="700" cy="124" r="1.5"/><circle cx="870" cy="100" r="1.3"/></g>
+      <g class="bintang" transform="translate(1000 0)"><circle cx="90" cy="46" r="1.6"/><circle cx="260" cy="30" r="1.2"/><circle cx="420" cy="70" r="1.8"/><circle cx="610" cy="40" r="1.3"/><circle cx="780" cy="64" r="1.7"/><circle cx="930" cy="28" r="1.2"/></g>
+      <g class="bintang" transform="translate(1000 0)"><circle cx="150" cy="104" r="1.2"/><circle cx="330" cy="120" r="1.6"/><circle cx="520" cy="98" r="1.1"/><circle cx="700" cy="124" r="1.5"/><circle cx="870" cy="100" r="1.3"/></g>
     </g>
-  </g></g>
 
-  <text class="mono" x="236" y="86" font-size="17" fill="#e08ab8" opacity=".9">&gt; whoami</text>
-  <text class="sans" x="234" y="144" font-size="56" font-weight="800" fill="#f6edf1">Angga I. Pratama</text>
-  <text class="mono" x="236" y="186" font-size="24" fill="#e08ab8">a.k.a. felix-d-cat<tspan class="kursor">_</tspan></text>
-  <text class="sans" x="236" y="228" font-size="17" fill="#d9c3cf">Unit Sistem Informasi · FTMM · Universitas Airlangga</text>
+    <!-- teks -->
+    <text class="mono" x="64" y="62" font-size="16" fill="#e08ab8">meow, halo!</text>
+    <text class="sans" x="62" y="124" font-size="62" font-weight="800" fill="#f6edf1">Aku Angga</text>
+    <text class="mono" x="64" y="160" font-size="22" fill="#e08ab8">a.k.a. felix-d-cat</text>
+    <text class="sans" x="64" y="188" font-size="17" fill="#d9c3cf">Lulusan Data Science · Full-Stack Developer · Pencinta kucing</text>
+
+    <!-- jalur terbang: pelangi + kucing -->
+    <g transform="translate(0 262)"><g class="terbang">
+      <g class="naik">
+        <g class="pelangi" transform="translate(-300 -26)">
+          <rect x="0" y="0" width="300" height="8" rx="4" fill="#ff6b8a"/>
+          <rect x="0" y="9" width="300" height="8" rx="4" fill="#ffb36b"/>
+          <rect x="0" y="18" width="300" height="8" rx="4" fill="#ffe27a"/>
+          <rect x="0" y="27" width="300" height="8" rx="4" fill="#8be9a8"/>
+          <rect x="0" y="36" width="300" height="8" rx="4" fill="#6bb8ff"/>
+          <rect x="0" y="45" width="300" height="8" rx="4" fill="#b48bff"/>
+        </g>
+        <!-- kucing tampak samping, menghadap kanan -->
+        <g transform="translate(0 -28)">
+          <path class="ekor" d="M-4 22 C-30 14 -34 -6 -22 -14" fill="none" stroke="#cbb4c0" stroke-width="7" stroke-linecap="round"/>
+          <rect class="kaki" x="2" y="38" width="9" height="20" rx="4.5" fill="#cbb4c0"/>
+          <rect class="kaki b" x="20" y="38" width="9" height="20" rx="4.5" fill="#cbb4c0"/>
+          <rect x="-10" y="6" width="74" height="42" rx="21" fill="#f6edf1"/>
+          <path d="M6 8 L12 24 M22 6 L28 24 M38 8 L44 24" stroke="#cbb4c0" stroke-width="4" stroke-linecap="round"/>
+          <rect class="kaki b" x="44" y="38" width="9" height="20" rx="4.5" fill="#cbb4c0"/>
+          <rect class="kaki" x="58" y="38" width="9" height="20" rx="4.5" fill="#cbb4c0"/>
+          <path d="M54 6 L56 -16 L70 -4 Z M86 6 L84 -16 L70 -4 Z" fill="#f6edf1" stroke="#cbb4c0" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M58 0 L58 -10 L65 -4 Z M82 0 L82 -10 L75 -4 Z" fill="#e08ab8"/>
+          <circle cx="70" cy="16" r="25" fill="#f6edf1"/>
+          <ellipse class="mata" cx="61" cy="12" rx="3.2" ry="4.6" fill="#26102a"/>
+          <ellipse class="mata" cx="80" cy="12" rx="3.2" ry="4.6" fill="#26102a"/>
+          <path d="M67 20 L73 20 L70 24 Z" fill="#e08ab8"/>
+          <path d="M70 24 Q66 30 62 28 M70 24 Q74 30 78 28" fill="none" stroke="#26102a" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M52 20 L38 17 M52 25 L38 28 M88 20 L102 17 M88 25 L102 28" stroke="#cbb4c0" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g></g>
+  </g>
 </svg>
