@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 110" width="1000" height="110" role="img" aria-label="Dibuat dengan cinta dan kopi FamilyMart">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#741847"/><stop offset=".55" stop-color="#2a0f1f"/><stop offset="1" stop-color="#16080f"/></linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; }
+    .hati { transform-box: fill-box; transform-origin: center; animation: denyut 1.6s ease infinite; }
+    @keyframes denyut { 0%, 100% { transform: scale(1); } 14% { transform: scale(1.22); } 28% { transform: scale(1); } 42% { transform: scale(1.14); } }
+    @media (prefers-reduced-motion: reduce) { .hati { animation: none; } }
+  </style>
+  <rect width="1000" height="110" rx="16" fill="url(#bg)"/>
+  <path class="hati" d="M48 52 C48 42 60 38 66 46 C72 38 84 42 84 52 C84 64 66 74 66 74 C66 74 48 64 48 52 Z" fill="#ff6b8a"/>
+  <text class="sans" x="104" y="62" font-size="22" font-weight="700" fill="#f6edf1">Dibuat dengan cinta dan kopi FamilyMart.</text>
+  <text class="mono" x="104" y="86" font-size="13" fill="#e08ab8" opacity=".85">meow. terima kasih sudah mampir.</text>
+</svg>
