@@ -1,34 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="A sleeping cat. Thanks for stopping by.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="A cat asleep on the FLX-01 helmet in the hangar. Mission complete. Thanks for stopping by.">
   <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1f2430" stroke-width=".6" opacity=".55"/></pattern><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0e14"/><stop offset="1" stop-color="#141a2a"/></linearGradient></defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1428"/><stop offset="1" stop-color="#0a1020"/></linearGradient>
+    <pattern id="hazard" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#0a1020"/><rect width="7" height="14" fill="#f8c630"/></pattern>
+  </defs>
   <style>
-    .sans { font-family: "Inter", "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, Menlo, Consolas, monospace; }
     .napas { transform-box: fill-box; transform-origin: center bottom; animation: napas 3.4s ease-in-out infinite; }
     .z { animation: melayang 3.4s ease-in infinite; opacity: 0; }
     .z2 { animation-delay: -1.1s; } .z3 { animation-delay: -2.2s; }
+    .redup { animation: redup 4s ease-in-out infinite; }
     @keyframes napas { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.025, 1.06); } }
     @keyframes melayang { 0% { opacity: 0; transform: translate(0, 0); } 15% { opacity: .9; } 100% { opacity: 0; transform: translate(26px, -34px); } }
-    @media (prefers-reduced-motion: reduce) { .napas, .z { animation: none; } .z { opacity: .8; } }
+    @keyframes redup { 0%, 100% { opacity: .25; } 50% { opacity: .7; } }
+    @media (prefers-reduced-motion: reduce) { .napas, .z, .redup { animation: none; } .z { opacity: .8; } }
   </style>
-  <rect width="1000" height="150" rx="18" fill="url(#bg)"/>
-  <rect width="1000" height="150" rx="18" fill="url(#grid)"/>
-  <rect x=".5" y=".5" width="999" height="149" rx="17.5" fill="none" stroke="#1f2430"/>
-  <g transform="translate(130 96)">
+  <rect width="1000" height="150" rx="12" fill="url(#bg)"/>
+  <rect x=".5" y=".5" width="999" height="149" rx="11.5" fill="none" stroke="#1b2742"/>
+  <!-- lantai hangar -->
+  <rect x="1" y="136" width="998" height="13" fill="url(#hazard)" opacity=".85"/>
+
+  <!-- helm FLX-01 yang diparkir, mata visor redup (mode istirahat) -->
+  <g transform="translate(150 136)">
+    <path d="M-62 0 L-66 -46 L-44 -74 Q0 -88 44 -74 L66 -46 L62 0 Z" fill="#eef2f8" stroke="#0a1020" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M-66 -46 L-44 -40 L-42 0 L-62 0 Z M66 -46 L44 -40 L42 0 L62 0 Z" fill="#2f6fe4" stroke="#0a1020" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M-48 -48 H48 L45 -30 H-45 Z" fill="#0a1020"/>
+    <g class="redup" fill="#5eead4"><path d="M-40 -38 Q-28 -46 -12 -40 Q-26 -33 -40 -38 Z"/><path d="M40 -38 Q28 -46 12 -40 Q26 -33 40 -38 Z"/></g>
+    <path d="M-14 -16 H14 L11 0 H-11 Z" fill="#c3cddd" stroke="#0a1020" stroke-width="2"/>
+    <text x="0" y="-56" class="mono" font-size="10" font-weight="700" fill="#1d4aa8" text-anchor="middle">FLX-01</text>
+  </g>
+
+  <!-- kucing tidur di atas helm -->
+  <g transform="translate(150 30) scale(.62)">
     <g class="napas">
-      <ellipse cx="0" cy="22" rx="74" ry="26" fill="#e6e8ef"/>
-      <path d="M-30 -2 C-20 -6 -8 -6 2 -2" stroke="#9aa1b2" stroke-width="5" fill="none" stroke-linecap="round"/>
-      <path d="M12 0 C24 -4 36 -2 44 4" stroke="#9aa1b2" stroke-width="5" fill="none" stroke-linecap="round"/>
-      <circle cx="-48" cy="16" r="26" fill="#e6e8ef"/>
-      <path d="M-70 2 L-72 -18 L-56 -6 Z M-34 0 L-30 -18 L-44 -6 Z" fill="#e6e8ef" stroke="#9aa1b2" stroke-width="2" stroke-linejoin="round"/>
-      <path d="M-60 16 Q-55 20 -50 16 M-44 16 Q-39 20 -34 16" stroke="#0c0e14" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-      <path d="M-50 24 L-44 24 L-47 28 Z" fill="#f472b6"/>
-      <path d="M62 20 C90 14 96 40 70 44" stroke="#e6e8ef" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <ellipse cx="0" cy="22" rx="74" ry="26" fill="#d9dfea" stroke="#0a1020" stroke-width="3"/>
+      <path d="M-30 -2 C-20 -6 -8 -6 2 -2" stroke="#8d9ab4" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M12 0 C24 -4 36 -2 44 4" stroke="#8d9ab4" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <circle cx="-48" cy="16" r="26" fill="#d9dfea" stroke="#0a1020" stroke-width="3"/>
+      <path d="M-70 2 L-72 -18 L-56 -6 Z M-34 0 L-30 -18 L-44 -6 Z" fill="#d9dfea" stroke="#0a1020" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M-60 16 Q-55 20 -50 16 M-44 16 Q-39 20 -34 16" stroke="#0a1020" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <path d="M-50 24 L-44 24 L-47 28 Z" fill="#e0393e"/>
+      <path d="M62 20 C90 14 96 40 70 44" stroke="#d9dfea" stroke-width="9" fill="none" stroke-linecap="round"/>
     </g>
-    <g fill="#f472b6" font-weight="800" class="sans">
-      <text class="z" x="-20" y="-22" font-size="22">z</text><text class="z z2" x="-20" y="-22" font-size="17">z</text><text class="z z3" x="-20" y="-22" font-size="13">z</text>
+    <g fill="#f8c630" font-weight="800" class="sans">
+      <text class="z" x="-4" y="6" font-size="26">z</text><text class="z z2" x="-4" y="6" font-size="20">z</text><text class="z z3" x="-4" y="6" font-size="15">z</text>
     </g>
   </g>
-  <text class="sans" x="290" y="70" font-size="26" font-weight="800" fill="#e6e8ef">Thanks for stopping by.</text>
-  <text class="sans" x="290" y="100" font-size="16" fill="#9aa1b2">If you made it this far, we either both love cats, or you are just curious.</text>
-  <text class="sans" x="290" y="124" font-size="14" fill="#f472b6">Made with love and coffee.</text>
+
+  <text class="mono" x="290" y="44" font-size="12" font-weight="700" fill="#f8c630">MISSION COMPLETE · RETURNING TO HANGAR</text>
+  <text class="sans" x="290" y="74" font-size="26" font-weight="800" fill="#e9eef7">Thanks for stopping by.</text>
+  <text class="sans" x="290" y="102" font-size="16" fill="#a3afc6">The pilot is off duty. The cat claimed the helmet again.</text>
+  <text class="sans" x="290" y="124" font-size="14" fill="#5eead4">Built with coffee, mobile suits, and cats.</text>
 </svg>

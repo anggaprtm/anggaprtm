@@ -1,45 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 258" width="1000" height="258" role="img" aria-label="Tools: Data (Python, SQL, Statistics, Machine Learning, Data Visualization); Web (PHP, Laravel, JavaScript, TypeScript, React, Next.js, MySQL, Prisma, Tailwind, Bootstrap); Server (Linux, Nginx, Apache, Proxmox, Supervisor, Git)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-label="Loadout: Data (Python, SQL, Statistics, Machine Learning, Data Visualization); Web (PHP, Laravel, JavaScript, TypeScript, React, Next.js, MySQL, Prisma, Tailwind, Bootstrap); Server (Linux, Nginx, Apache, Proxmox, Supervisor, Git)">
   <style>
-    .sans { font-family: "Inter", "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif; }
-    .chip { animation: muncul .6s ease both; }
-    @keyframes muncul { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    .sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, Menlo, Consolas, monospace; letter-spacing: .6px; }
+    .chip { animation: muncul .5s ease both; }
+    @keyframes muncul { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) { .chip { animation: none; } }
   </style>
-  <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1f2430" stroke-width=".6" opacity=".55"/></pattern></defs>
-  <rect width="1000" height="258" rx="18" fill="#0c0e14"/>
-  <rect width="1000" height="258" rx="18" fill="url(#grid)"/>
-  <rect x=".5" y=".5" width="999" height="257" rx="17.5" fill="none" stroke="#1f2430"/>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1428"/><stop offset="1" stop-color="#0a1020"/></linearGradient></defs>
+  <rect width="1000" height="280" rx="12" fill="url(#bg)"/>
+  <rect x=".5" y=".5" width="999" height="279" rx="11.5" fill="none" stroke="#1b2742"/>
   <g>
-  <text class="sans" x="34" y="42" font-size="19" font-weight="800" fill="#e6e8ef">Data</text>
-  <text class="sans" x="34" y="61" font-size="12" fill="#f472b6" font-family="JetBrains Mono,Fira Code,ui-monospace,Menlo,Consolas,monospace">// where I started</text>
-    <g class="chip"><rect x="190" y="28" width="84" height="30" rx="15" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".7"/><circle cx="204" cy="43" r="3" fill="#f472b6"/><text class="sans" x="214" y="48" font-size="13" fill="#e6e8ef">Python</text></g>
-    <g class="chip"><rect x="284" y="28" width="61" height="30" rx="15" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".7"/><circle cx="298" cy="43" r="3" fill="#f472b6"/><text class="sans" x="308" y="48" font-size="13" fill="#e6e8ef">SQL</text></g>
-    <g class="chip"><rect x="355" y="28" width="115" height="30" rx="15" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".7"/><circle cx="369" cy="43" r="3" fill="#f472b6"/><text class="sans" x="379" y="48" font-size="13" fill="#e6e8ef">Statistics</text></g>
-    <g class="chip"><rect x="480" y="28" width="161" height="30" rx="15" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".7"/><circle cx="494" cy="43" r="3" fill="#f472b6"/><text class="sans" x="504" y="48" font-size="13" fill="#e6e8ef">Machine Learning</text></g>
-    <g class="chip"><rect x="651" y="28" width="176" height="30" rx="15" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".7"/><circle cx="665" cy="43" r="3" fill="#f472b6"/><text class="sans" x="675" y="48" font-size="13" fill="#e6e8ef">Data Visualization</text></g>
+  <rect x="30" y="30" width="4" height="52" fill="#e0393e"/>
+  <text class="mono" x="46" y="41" font-size="10.5" font-weight="700" fill="#f26b6f">SENSORS</text>
+  <text class="sans" x="46" y="63" font-size="19" font-weight="800" fill="#e9eef7">Data</text>
+  <text class="sans" x="46" y="81" font-size="12" fill="#a3afc6">where I started</text>
+    <g class="chip"><polygon points="218,30 290,30 290,52 282,60 210,60 210,38" fill="#e0393e" fill-opacity=".13" stroke="#e0393e" stroke-opacity=".75"/><rect x="220" y="42" width="6" height="6" fill="#e0393e"/><text class="sans" x="234" y="50" font-size="13" fill="#e9eef7">Python</text></g>
+    <g class="chip"><polygon points="308,30 357,30 357,52 349,60 300,60 300,38" fill="#e0393e" fill-opacity=".13" stroke="#e0393e" stroke-opacity=".75"/><rect x="310" y="42" width="6" height="6" fill="#e0393e"/><text class="sans" x="324" y="50" font-size="13" fill="#e9eef7">SQL</text></g>
+    <g class="chip"><polygon points="375,30 478,30 478,52 470,60 367,60 367,38" fill="#e0393e" fill-opacity=".13" stroke="#e0393e" stroke-opacity=".75"/><rect x="377" y="42" width="6" height="6" fill="#e0393e"/><text class="sans" x="391" y="50" font-size="13" fill="#e9eef7">Statistics</text></g>
+    <g class="chip"><polygon points="496,30 645,30 645,52 637,60 488,60 488,38" fill="#e0393e" fill-opacity=".13" stroke="#e0393e" stroke-opacity=".75"/><rect x="498" y="42" width="6" height="6" fill="#e0393e"/><text class="sans" x="512" y="50" font-size="13" fill="#e9eef7">Machine Learning</text></g>
+    <g class="chip"><polygon points="663,30 827,30 827,52 819,60 655,60 655,38" fill="#e0393e" fill-opacity=".13" stroke="#e0393e" stroke-opacity=".75"/><rect x="665" y="42" width="6" height="6" fill="#e0393e"/><text class="sans" x="679" y="50" font-size="13" fill="#e9eef7">Data Visualization</text></g>
 </g>
 <g>
-  <text class="sans" x="34" y="108" font-size="19" font-weight="800" fill="#e6e8ef">Web</text>
-  <text class="sans" x="34" y="127" font-size="12" fill="#a78bfa" font-family="JetBrains Mono,Fira Code,ui-monospace,Menlo,Consolas,monospace">// home these days</text>
-    <g class="chip"><rect x="190" y="94" width="61" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="204" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="214" y="114" font-size="13" fill="#e6e8ef">PHP</text></g>
-    <g class="chip"><rect x="261" y="94" width="91" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="275" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="285" y="114" font-size="13" fill="#e6e8ef">Laravel</text></g>
-    <g class="chip"><rect x="362" y="94" width="115" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="376" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="386" y="114" font-size="13" fill="#e6e8ef">JavaScript</text></g>
-    <g class="chip"><rect x="487" y="94" width="115" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="501" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="511" y="114" font-size="13" fill="#e6e8ef">TypeScript</text></g>
-    <g class="chip"><rect x="612" y="94" width="76" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="626" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="636" y="114" font-size="13" fill="#e6e8ef">React</text></g>
-    <g class="chip"><rect x="698" y="94" width="91" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="712" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="722" y="114" font-size="13" fill="#e6e8ef">Next.js</text></g>
-    <g class="chip"><rect x="799" y="94" width="76" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="813" cy="109" r="3" fill="#a78bfa"/><text class="sans" x="823" y="114" font-size="13" fill="#e6e8ef">MySQL</text></g>
-    <g class="chip"><rect x="190" y="134" width="84" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="204" cy="149" r="3" fill="#a78bfa"/><text class="sans" x="214" y="154" font-size="13" fill="#e6e8ef">Prisma</text></g>
-    <g class="chip"><rect x="284" y="134" width="99" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="298" cy="149" r="3" fill="#a78bfa"/><text class="sans" x="308" y="154" font-size="13" fill="#e6e8ef">Tailwind</text></g>
-    <g class="chip"><rect x="393" y="134" width="107" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".7"/><circle cx="407" cy="149" r="3" fill="#a78bfa"/><text class="sans" x="417" y="154" font-size="13" fill="#e6e8ef">Bootstrap</text></g>
+  <rect x="30" y="106" width="4" height="70" fill="#2f6fe4"/>
+  <text class="mono" x="46" y="117" font-size="10.5" font-weight="700" fill="#6b9bf2">MAIN ARMAMENT</text>
+  <text class="sans" x="46" y="139" font-size="19" font-weight="800" fill="#e9eef7">Web</text>
+  <text class="sans" x="46" y="157" font-size="12" fill="#a3afc6">home these days</text>
+    <g class="chip"><polygon points="218,106 267,106 267,128 259,136 210,136 210,114" fill="#2f6fe4" fill-opacity=".13" stroke="#2f6fe4" stroke-opacity=".75"/><rect x="220" y="118" width="6" height="6" fill="#2f6fe4"/><text class="sans" x="234" y="126" font-size="13" fill="#e9eef7">PHP</text></g>
+    <g class="chip"><polygon points="285,106 364,106 364,128 356,136 277,136 277,114" fill="#2f6fe4" fill-opacity=".13" stroke="#2f6fe4" stroke-opacity=".75"/><rect x="287" y="118" width="6" height="6" fill="#2f6fe4"/><text class="sans" x="301" y="126" font-size="13" fill="#e9eef7">Laravel</text></g>
+    <g class="chip"><polygon points="382,106 485,106 485,128 477,136 374,136 374,114" fill="#2f6fe4" fill-opacity=".13" stroke="#2f6fe4" stroke-opacity=".75"/><rect x="384" y="118" width="6" height="6" fill="#2f6fe4"/><text class="sans" x="398" y="126" font-size="13" fill="#e9eef7">JavaScript</text></g>
+    <g class="chip"><polygon points="503,106 606,106 606,128 598,136 495,136 495,114" fill="#2f6fe4" fill-opacity=".13" stroke="#2f6fe4" stroke-opacity=".75"/><rect x="505" y="118" width="6" height="6" fill="#2f6fe4"/><text class="sans" x="519" y="126" font-size="13" fill="#e9eef7">TypeScript</text></g>
+    <g class="chip"><polygon points="624,106 688,106 688,128 680,136 616,136 616,114" fill="#2f6fe4" fill-opacity=".13" stroke="#2f6fe4" stroke-opacity=".75"/><rect x="626" y="118" width="6" height="6" fill="#2f6fe4"/><text class="sans" x="640" y="126" font-size="13" fill="#e9eef7">React</text></g>
+    <g class="chip"><polygon points="706,106 785,106 785,128 777,136 698,136 698,114" fill="#2f6fe4" fill-opacity=".13" stroke="#2f6fe4" stroke-opacity=".75"/><rect x="708" y="118" width="6" height="6" fill="#2f6fe4"/><text class="sans" x="722" y="126" font-size="13" fill="#e9eef7">Next.js</text></g>
+    <g class="chip"><polygon points="803,106 867,106 867,128 859,136 795,136 795,114" fill="#2f6fe4" fill-opacity=".13" stroke="#2f6fe4" stroke-opacity=".75"/><rect x="805" y="118" width="6" height="6" fill="#2f6fe4"/><text class="sans" x="819" y="126" font-size="13" fill="#e9eef7">MySQL</text></g>
+    <g class="chip"><polygon points="885,106 957,106 957,128 949,136 877,136 877,114" fill="#2f6fe4" fill-opacity=".13" stroke="#2f6fe4" stroke-opacity=".75"/><rect x="887" y="118" width="6" height="6" fill="#2f6fe4"/><text class="sans" x="901" y="126" font-size="13" fill="#e9eef7">Prisma</text></g>
+    <g class="chip"><polygon points="218,146 305,146 305,168 297,176 210,176 210,154" fill="#2f6fe4" fill-opacity=".13" stroke="#2f6fe4" stroke-opacity=".75"/><rect x="220" y="158" width="6" height="6" fill="#2f6fe4"/><text class="sans" x="234" y="166" font-size="13" fill="#e9eef7">Tailwind</text></g>
+    <g class="chip"><polygon points="323,146 418,146 418,168 410,176 315,176 315,154" fill="#2f6fe4" fill-opacity=".13" stroke="#2f6fe4" stroke-opacity=".75"/><rect x="325" y="158" width="6" height="6" fill="#2f6fe4"/><text class="sans" x="339" y="166" font-size="13" fill="#e9eef7">Bootstrap</text></g>
 </g>
 <g>
-  <text class="sans" x="34" y="200" font-size="19" font-weight="800" fill="#e6e8ef">Server</text>
-  <text class="sans" x="34" y="219" font-size="12" fill="#67e8f9" font-family="JetBrains Mono,Fira Code,ui-monospace,Menlo,Consolas,monospace">// keeping it alive</text>
-    <g class="chip"><rect x="190" y="186" width="76" height="30" rx="15" fill="#67e8f9" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".7"/><circle cx="204" cy="201" r="3" fill="#67e8f9"/><text class="sans" x="214" y="206" font-size="13" fill="#e6e8ef">Linux</text></g>
-    <g class="chip"><rect x="276" y="186" width="76" height="30" rx="15" fill="#67e8f9" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".7"/><circle cx="290" cy="201" r="3" fill="#67e8f9"/><text class="sans" x="300" y="206" font-size="13" fill="#e6e8ef">Nginx</text></g>
-    <g class="chip"><rect x="362" y="186" width="84" height="30" rx="15" fill="#67e8f9" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".7"/><circle cx="376" cy="201" r="3" fill="#67e8f9"/><text class="sans" x="386" y="206" font-size="13" fill="#e6e8ef">Apache</text></g>
-    <g class="chip"><rect x="456" y="186" width="91" height="30" rx="15" fill="#67e8f9" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".7"/><circle cx="470" cy="201" r="3" fill="#67e8f9"/><text class="sans" x="480" y="206" font-size="13" fill="#e6e8ef">Proxmox</text></g>
-    <g class="chip"><rect x="557" y="186" width="115" height="30" rx="15" fill="#67e8f9" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".7"/><circle cx="571" cy="201" r="3" fill="#67e8f9"/><text class="sans" x="581" y="206" font-size="13" fill="#e6e8ef">Supervisor</text></g>
-    <g class="chip"><rect x="682" y="186" width="61" height="30" rx="15" fill="#67e8f9" fill-opacity=".14" stroke="#67e8f9" stroke-opacity=".7"/><circle cx="696" cy="201" r="3" fill="#67e8f9"/><text class="sans" x="706" y="206" font-size="13" fill="#e6e8ef">Git</text></g>
+  <rect x="30" y="200" width="4" height="52" fill="#f8c630"/>
+  <text class="mono" x="46" y="211" font-size="10.5" font-weight="700" fill="#f8c630">REACTOR &amp; FRAME</text>
+  <text class="sans" x="46" y="233" font-size="19" font-weight="800" fill="#e9eef7">Server</text>
+  <text class="sans" x="46" y="251" font-size="12" fill="#a3afc6">keeping it alive</text>
+    <g class="chip"><polygon points="218,200 282,200 282,222 274,230 210,230 210,208" fill="#f8c630" fill-opacity=".13" stroke="#f8c630" stroke-opacity=".75"/><rect x="220" y="212" width="6" height="6" fill="#f8c630"/><text class="sans" x="234" y="220" font-size="13" fill="#e9eef7">Linux</text></g>
+    <g class="chip"><polygon points="300,200 364,200 364,222 356,230 292,230 292,208" fill="#f8c630" fill-opacity=".13" stroke="#f8c630" stroke-opacity=".75"/><rect x="302" y="212" width="6" height="6" fill="#f8c630"/><text class="sans" x="316" y="220" font-size="13" fill="#e9eef7">Nginx</text></g>
+    <g class="chip"><polygon points="382,200 454,200 454,222 446,230 374,230 374,208" fill="#f8c630" fill-opacity=".13" stroke="#f8c630" stroke-opacity=".75"/><rect x="384" y="212" width="6" height="6" fill="#f8c630"/><text class="sans" x="398" y="220" font-size="13" fill="#e9eef7">Apache</text></g>
+    <g class="chip"><polygon points="472,200 551,200 551,222 543,230 464,230 464,208" fill="#f8c630" fill-opacity=".13" stroke="#f8c630" stroke-opacity=".75"/><rect x="474" y="212" width="6" height="6" fill="#f8c630"/><text class="sans" x="488" y="220" font-size="13" fill="#e9eef7">Proxmox</text></g>
+    <g class="chip"><polygon points="569,200 672,200 672,222 664,230 561,230 561,208" fill="#f8c630" fill-opacity=".13" stroke="#f8c630" stroke-opacity=".75"/><rect x="571" y="212" width="6" height="6" fill="#f8c630"/><text class="sans" x="585" y="220" font-size="13" fill="#e9eef7">Supervisor</text></g>
+    <g class="chip"><polygon points="690,200 739,200 739,222 731,230 682,230 682,208" fill="#f8c630" fill-opacity=".13" stroke="#f8c630" stroke-opacity=".75"/><rect x="692" y="212" width="6" height="6" fill="#f8c630"/><text class="sans" x="706" y="220" font-size="13" fill="#e9eef7">Git</text></g>
 </g>
 </svg>

@@ -1,42 +1,45 @@
 <a href="https://cataas.com/cat" title="Click for a random cat">
-  <img src="assets/header.svg" alt="felix-d-cat terminal: ASCII cat portrait, the name ANGGA, a.k.a. felix-d-cat. From data science to full-stack developer." width="100%">
+  <img src="assets/header.svg" alt="Cockpit feed of FLX-01 Felix, a cat-type mobile suit. Pilot: Angga, a.k.a. felix-d-cat. From data science to full-stack developer." width="100%">
 </a>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/background-Data_Science-f472b6?style=flat-square&logo=python&logoColor=white&labelColor=0c0e14" alt="Background: Data Science">
-  <img src="https://img.shields.io/badge/now-Full--Stack_Developer-a78bfa?style=flat-square&logo=laravel&logoColor=white&labelColor=0c0e14" alt="Now: Full-Stack Developer">
-  <img src="https://img.shields.io/badge/a.k.a.-felix--d--cat-67e8f9?style=flat-square&labelColor=0c0e14" alt="a.k.a. felix-d-cat">
-  <a href="https://github.com/anggaprtm?tab=followers"><img src="https://img.shields.io/github/followers/anggaprtm?style=flat-square&label=followers&color=f472b6&labelColor=0c0e14" alt="Followers"></a>
+  <img src="https://img.shields.io/badge/background-Data_Science-e0393e?style=flat-square&logo=python&logoColor=white&labelColor=0a1020" alt="Background: Data Science">
+  <img src="https://img.shields.io/badge/now-Full--Stack_Developer-2f6fe4?style=flat-square&logo=laravel&logoColor=white&labelColor=0a1020" alt="Now: Full-Stack Developer">
+  <img src="https://img.shields.io/badge/unit-FLX--01_Felix-f8c630?style=flat-square&labelColor=0a1020" alt="Unit: FLX-01 Felix">
+  <a href="https://github.com/anggaprtm?tab=followers"><img src="https://img.shields.io/github/followers/anggaprtm?style=flat-square&label=followers&color=eef2f8&labelColor=0a1020" alt="Followers"></a>
 </p>
 
-<p align="center"><sub><code>tip:</code> click the cat above for a random cat 🐾</sub></p>
+<p align="center"><sub><code>tip:</code> click the cockpit feed for a random cat. Every pilot needs a co-pilot 🐾</sub></p>
 
-## `❯ whoami`
+## `[01] PILOT DATA`
 
 I started out in **data**: statistics, models, and the habit of asking *"what is the data actually saying?"*. Over time I found I enjoyed building things people use right away, so I switched tracks and became a **full-stack developer**: database, back-end, front-end, all the way to running the servers.
 
 Most of what I build today are apps for the faculty I work at. But I want to build apps for a **wider public** too, and that's where I'm heading.
 
 And yes, I love cats. That's why in the code world I sometimes go by **felix-d-cat**. 🐱
+I'm also a Gundam fan, so this profile is my hangar, and its mobile suit is a cat. Obviously. 🤖
 
 ```yaml
-name:      Angga
-alias:     felix-d-cat
-from:      data science
-now:       full-stack developer
-focus:     apps for a wider public
-fuel:      coffee
-cats:      yes
+# mobile suit spec sheet
+model:     FLX-01 Felix
+type:      cat-type mobile suit, full-stack spec
+pilot:     Angga (a.k.a. felix-d-cat)
+origin:    data science
+role:      full-stack developer
+mission:   apps for a wider public
+reactor:   coffee
+sensors:   cat ears, always on
 ```
 
-## `❯ git log --journey`
+## `[02] SORTIE LOG`
 
 <p align="center">
-  <img src="assets/journey.svg" alt="From Data Science, a career switch, to Full-Stack, then the next public app" width="100%">
+  <img src="assets/journey.svg" alt="Sortie log: OP-01 Data Science, OP-02 the switch, OP-03 Full-Stack, OP-04 public apps next" width="100%">
 </p>
 
 <details>
-<summary><code>01</code> <b>Data Science</b> · where it all began</summary>
+<summary><code>OP-01</code> <b>Data Science</b> · where it all began</summary>
 
 <br>
 
@@ -45,7 +48,7 @@ This is where I learned to think with data: cleaning it, finding its patterns, a
 </details>
 
 <details>
-<summary><code>02</code> <b>The switch</b> · from notebooks to web apps</summary>
+<summary><code>OP-02</code> <b>The switch</b> · refit, from notebooks to web apps</summary>
 
 <br>
 
@@ -54,7 +57,7 @@ Analysis that stays in a notebook rarely gets used by anyone. I wanted my work t
 </details>
 
 <details>
-<summary><code>03</code> <b>Full-Stack</b> · now</summary>
+<summary><code>OP-03</code> <b>Full-Stack</b> · active sortie</summary>
 
 <br>
 
@@ -63,7 +66,7 @@ I handle everything myself: database design, back-end, UI, bots, all the way to 
 </details>
 
 <details>
-<summary><code>04</code> <b>Public apps</b> · next</summary>
+<summary><code>OP-04</code> <b>Public apps</b> · next launch window</summary>
 
 <br>
 
@@ -71,13 +74,13 @@ Nothing announced yet. But the direction is clear: apps used by many people, not
 
 </details>
 
-## `❯ ls ~/tools`
+## `[03] LOADOUT`
 
 <p align="center">
-  <img src="assets/skills.svg" alt="Data: Python, SQL, Statistics, Machine Learning, Data Visualization. Web: PHP, Laravel, JavaScript, TypeScript, React, Next.js, MySQL, Prisma, Tailwind, Bootstrap. Server: Linux, Nginx, Apache, Proxmox, Supervisor, Git." width="100%">
+  <img src="assets/skills.svg" alt="Loadout. Sensors (Data): Python, SQL, Statistics, Machine Learning, Data Visualization. Main armament (Web): PHP, Laravel, JavaScript, TypeScript, React, Next.js, MySQL, Prisma, Tailwind, Bootstrap. Reactor and frame (Server): Linux, Nginx, Apache, Proxmox, Supervisor, Git." width="100%">
 </p>
 
-## `❯ ls ~/projects`
+## `[04] DEPLOYED UNITS`
 
 <table>
   <tr>
@@ -106,16 +109,16 @@ Nothing announced yet. But the direction is clear: apps used by many people, not
   </tr>
 </table>
 
-<p align="center"><sub><code>[ next slot: empty · still thinking ]</code></sub></p>
+<p align="center"><sub><code>[ hangar bay 05: empty · next unit still on the drawing board ]</code></sub></p>
 
-## `❯ metrics --live`
+## `[05] COMBAT RECORD`
 
 <p align="center">
   <img src="metrics.terminal.svg" alt="Isometric contribution calendar and my most used languages" width="100%">
 </p>
 
 <details>
-<summary><code>❯ metrics --habits</code> · coding habits & achievements</summary>
+<summary><code>pilot --habits</code> · coding habits & achievements</summary>
 
 <br>
 
@@ -127,7 +130,23 @@ Nothing announced yet. But the direction is clear: apps used by many people, not
 
 <sub>Updated daily by <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
 
-## `❯ cat ~/.purrc`
+## `[06] HANGAR BREAK ROOM`
+
+<details>
+<summary><code>❯ ./launch --catapult</code></summary>
+
+```console
+$ ./launch --catapult
+[ ok ] linear catapult ......... charged
+[ ok ] pilot ................... angga
+[ ok ] co-pilot ................ cat (asleep on the console)
+[warn] cat removed from console. cat returned to console.
+[ ok ] launching anyway
+
+FLX-01 Felix, launching!
+```
+
+</details>
 
 <details>
 <summary><code>❯ pet --cat</code></summary>
@@ -150,6 +169,7 @@ $ pet --cat
 <br>
 
 - 🐈 Cat lover, obviously.
+- 🤖 Gundam fan. FLX-01 Felix is my own design: a mobile suit with cat ears and a V-fin.
 - 📊 Still into data, especially when it can be turned into something useful.
 - ☕ Powered by coffee.
 - 🏷️ Releases get calendar tags like `v2026.12.1`, because they're easier to remember than guessing minor vs. major.
@@ -170,5 +190,5 @@ The cat has already eaten 3 times today. Try again later. =^.^=
 </details>
 
 <p align="center">
-  <img src="assets/footer.svg" alt="A sleeping cat. Thanks for stopping by." width="100%">
+  <img src="assets/footer.svg" alt="A cat asleep on the FLX-01 helmet in the hangar. Mission complete, thanks for stopping by." width="100%">
 </p>
